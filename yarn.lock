@@ -2566,9 +2566,9 @@ __metadata:
   linkType: hard
 
 "@fontsource/roboto@npm:^5.0.5":
-  version: 5.0.5
-  resolution: "@fontsource/roboto@npm:5.0.5"
-  checksum: 07d3aa70e60b38258055ef1ec478898da52c9f156c52199c2aca2a3d313f52674d662f24a6452605a9ecdfdb1f345df1972efe45bc534269947ff7f5565ffca0
+  version: 5.3.1
+  resolution: "@fontsource/roboto@npm:5.3.1"
+  checksum: dc889badd994679f3c6297976b3cd004e66dcb6091dbe68705e3485f786328d87e8d9abedb9f651cd8145b85e5246be451375ed9c0fd4344557993ee0d08894d
   languageName: node
   linkType: hard
 
